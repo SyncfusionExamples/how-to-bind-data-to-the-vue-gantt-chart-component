@@ -1,6 +1,6 @@
 # Vue Gantt Chart Data Binding Example
 
-This repository contains a Vue 3 app that binds a Syncfusion Gantt chart to remote task data using `DataManager` and `WebApiAdaptor`.
+This repository contains a Vue 3 app that binds a [Vue Gantt Chart](https://www.syncfusion.com/vue-components/vue-gantt-chart) to remote task data using `DataManager` and `WebApiAdaptor`.
 
 ## Project overview
 
@@ -47,7 +47,10 @@ http://localhost:8080/
 - The current code uses remote data via `DataManager` and `WebApiAdaptor`.
 - `src/data.js` contains local sample data not imported into `App.vue`.
 
-## Links
+## Related Links
 
-- Syncfusion Gantt docs: https://ej2.syncfusion.com/vue/documentation/gantt/data-binding
-- Remote data demo: https://ej2.syncfusion.com/vue/demos/#/material/gantt/remote-data.html
+- [Explore Vue Gantt Chart](https://www.syncfusion.com/vue-components/vue-gantt-chart)
+- [Vue Gantt Data Binding Documentation](https://ej2.syncfusion.com/vue/documentation/gantt/data-binding)
+- [Vue Gantt Chart Getting Started Guide](https://ej2.syncfusion.com/vue/documentation/gantt/getting-started-vue)
+- [Feature Modules](https://ej2.syncfusion.com/vue/documentation/gantt/module)
+- [Vue Gantt Chart Live Demos and Examples](https://ej2.syncfusion.com/vue/demos/#/tailwind3/gantt/remote-data.html)
